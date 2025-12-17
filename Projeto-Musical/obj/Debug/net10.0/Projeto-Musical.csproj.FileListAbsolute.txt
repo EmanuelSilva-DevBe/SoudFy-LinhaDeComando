@@ -1,0 +1,14 @@
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/bin/Debug/net10.0/Projeto-Musical
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/bin/Debug/net10.0/Projeto-Musical.deps.json
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/bin/Debug/net10.0/Projeto-Musical.runtimeconfig.json
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/bin/Debug/net10.0/Projeto-Musical.dll
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/bin/Debug/net10.0/Projeto-Musical.pdb
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/Projeto-Musical.GeneratedMSBuildEditorConfig.editorconfig
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/Projeto-Musical.AssemblyInfoInputs.cache
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/Projeto-Musical.AssemblyInfo.cs
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/Projeto-Musical.csproj.CoreCompileInputs.cache
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/Projeto-Musical.dll
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/refint/Projeto-Musical.dll
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/Projeto-Musical.pdb
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/Projeto-Musical.genruntimeconfig.cache
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/ref/Projeto-Musical.dll

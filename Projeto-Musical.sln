@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Projeto-Musical", "Projeto-Musical\Projeto-Musical.csproj", "{BEFC953D-0448-4208-8740-97F65B510810}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "exercicios", "exercicios\exercicios.csproj", "{E2D54BA7-1369-4B65-AD9D-C10FAD21D599}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BEFC953D-0448-4208-8740-97F65B510810}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEFC953D-0448-4208-8740-97F65B510810}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEFC953D-0448-4208-8740-97F65B510810}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEFC953D-0448-4208-8740-97F65B510810}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2D54BA7-1369-4B65-AD9D-C10FAD21D599}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2D54BA7-1369-4B65-AD9D-C10FAD21D599}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2D54BA7-1369-4B65-AD9D-C10FAD21D599}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2D54BA7-1369-4B65-AD9D-C10FAD21D599}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
