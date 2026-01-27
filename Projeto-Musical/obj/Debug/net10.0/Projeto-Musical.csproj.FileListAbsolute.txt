@@ -12,3 +12,4 @@
 /home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/Projeto-Musical.pdb
 /home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/Projeto-Musical.genruntimeconfig.cache
 /home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/ref/Projeto-Musical.dll
+/home/alpha7/Downloads/Projeto-Musical/Projeto-Musical/obj/Debug/net10.0/Projeto-Musical.sourcelink.json
